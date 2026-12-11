@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBRAPI – Instituto Brasileiro de Pesquisas Inúteis</title>
+<meta name="description" content="O IBRAPI é um instituto fictício de humor que responde, com rigor absoluto, as perguntas que ninguém fez. Vote nas pesquisas no TikTok, Instagram, YouTube e Facebook.">
+<meta property="og:title" content="IBRAPI – Instituto Brasileiro de Pesquisas Inúteis">
+<meta property="og:description" content="Ciência que ninguém pediu. Vote nas pesquisas e discorde nos comentários.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibrapi.com.br/">
+<meta name="theme-color" content="#14213D">
+<link rel="canonical" href="https://ibrapi.com.br/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2314213D'/%3E%3Cellipse cx='32' cy='38' rx='15' ry='17' fill='white'/%3E%3Ccircle cx='25' cy='27' r='7' fill='%2314213D' stroke='%23F5B700' stroke-width='2.5'/%3E%3Ccircle cx='39' cy='27' r='7' fill='%2314213D' stroke='%23F5B700' stroke-width='2.5'/%3E%3Cpath d='M29 34h6l-3 5z' fill='%23F5B700'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zilla-slab@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zilla-slab@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/public-sans@5/800.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "IBRAPI – Instituto Brasileiro de Pesquisas Inúteis",
+  "alternateName": "IBRAPI",
+  "url": "https://ibrapi.com.br/",
+  "description": "Instituto fictício de humor. Ciência que ninguém pediu.",
+  "email": "ibrapi.oficial@gmail.com",
+  "sameAs": [
+    "https://www.tiktok.com/@ibrapi.oficial",
+    "https://www.instagram.com/ibrapi.oficial/",
+    "https://www.youtube.com/@ibrapi.oficial",
+    "https://www.facebook.com/ibrapi.oficial/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#14213D;
+    --ink-deep:#0D172C;
+    --paper:#FFFFFF;
+    --form:#EAF0F8;
+    --rule:#C7D2E5;
+    --sun:#F5B700;
+    --muted:#4A5878;
+    --display:"Zilla Slab", Rockwell, "Roboto Slab", Georgia, serif;
+    --text:"Public Sans", "Segoe UI", Arial, sans-serif;
+    --wrap:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;font-family:var(--text);font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+  img,svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0}
+  h2{font-size:clamp(34px,4.4vw,52px);letter-spacing:-.01em}
+  .lede{font-size:20px;color:var(--muted);max-width:60ch;margin:16px 0 0}
+
+  /* topo */
+  .top{background:var(--ink);color:#fff}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand svg{width:40px;height:52px}
+  .brand b{font-family:var(--display);font-size:28px;letter-spacing:.04em}
+  .top nav{display:flex;gap:28px;font-weight:600;font-size:16px}
+  .top nav a{text-decoration:none;opacity:.85}
+  .top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--sun)}
+
+  /* abertura */
+  .hero{background:var(--ink);color:#fff;padding:56px 0 96px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(56px,8.4vw,112px);letter-spacing:-.02em}
+  .hero-texto p{font-size:21px;max-width:34ch;margin:24px 0 0;color:#D8E0EE}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .btn{display:inline-block;font:700 17px/1 var(--text);padding:17px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--sun);cursor:pointer}
+  .btn-sun{background:var(--sun);color:var(--ink)}
+  .btn-sun:hover{background:#FFC929}
+  .btn-line{background:transparent;color:#fff}
+  .btn-line:hover{background:rgba(245,183,0,.12)}
+
+  /* formulário de coleta */
+  .ficha{background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:12px 12px 0 var(--sun);position:relative}
+  .ficha header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 24px;border-bottom:2px solid var(--ink);font-size:14px;font-weight:600}
+  .ficha header span:last-child{color:var(--muted);font-weight:400}
+  .ficha form,.ficha .resultado{padding:24px}
+  .ficha legend{font-family:var(--display);font-size:32px;line-height:1.1;font-weight:700;padding:0;margin-bottom:6px}
+  .ficha fieldset{border:0;margin:0;padding:0}
+  .ficha .instr{font-size:15px;color:var(--muted);margin:0 0 18px}
+  .opcao{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--rule);border-bottom-width:0;cursor:pointer;font-weight:600}
+  .opcao:last-of-type{border-bottom-width:1px}
+  .opcao:hover{background:var(--form)}
+  .opcao input{appearance:none;width:22px;height:22px;margin:0;border:2px solid var(--ink);border-radius:2px;display:grid;place-items:center;flex:none;cursor:pointer}
+  .opcao input:checked{background:var(--ink)}
+  .opcao input:checked::after{content:"";width:6px;height:11px;border:solid var(--sun);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+  .opcao:has(input:checked){background:var(--form)}
+  .ficha .enviar{margin-top:20px;width:100%;background:var(--ink);color:#fff;border-color:var(--ink)}
+  .ficha .enviar:hover{background:#1E3160}
+  .ficha .enviar:disabled{opacity:.45;cursor:not-allowed}
+  .resultado[hidden]{display:none}
+  .resultado{position:relative;min-height:380px;color:var(--ink)}
+  .resultado h3{font-size:30px;margin-bottom:12px}
+  .resultado p{margin:0 0 14px}
+  .resultado .protocolo{font-family:var(--display);font-size:22px;font-weight:600}
+  .resultado .voltar{background:none;border:0;padding:0;font:600 16px var(--text);color:var(--ink);text-decoration:underline;cursor:pointer}
+  .carimbo{position:absolute;right:22px;bottom:30px;border:5px solid var(--sun);color:var(--sun);border-radius:8px;padding:8px 16px;font:700 22px/1 var(--display);letter-spacing:.06em;transform:rotate(-11deg);background:rgba(255,255,255,.85)}
+  .carimbo.bate{animation:bate .42s cubic-bezier(.2,1.6,.4,1) both}
+  @keyframes bate{from{transform:rotate(-11deg) scale(2.4);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:1}}
+  @media (prefers-reduced-motion:reduce){.carimbo.bate{animation:none}}
+
+  /* constantes */
+  .constantes{background:var(--sun);color:var(--ink)}
+  .constantes dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:22px 0}
+  .constantes dl>div{padding:0 24px;border-left:2px solid var(--ink)}
+  .constantes dl>div:first-child{border-left:0;padding-left:0}
+  .constantes dt{font-size:15px;font-weight:600}
+  .constantes dd{margin:0;font-family:var(--display);font-size:30px;font-weight:700;line-height:1.15}
+
+  /* pauta */
+  .pauta{padding:104px 0 96px}
+  .registro{margin-top:48px;border-top:3px solid var(--ink)}
+  .linha{display:grid;grid-template-columns:110px 1fr 180px;gap:24px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+  .linha .num{font-family:var(--display);font-size:22px;font-weight:600;color:var(--muted)}
+  .linha h3{font-size:28px;margin-bottom:6px}
+  .linha p{margin:0;color:var(--muted);max-width:62ch}
+  .situacao{justify-self:end;font-size:15px;font-weight:600;padding:6px 12px;border:2px solid var(--ink);border-radius:999px;white-space:nowrap}
+  .situacao.aberta{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .pauta .nota{margin-top:28px;font-size:16px;color:var(--muted)}
+
+  /* organograma */
+  .org{background:var(--form);padding:104px 0}
+  .arvore{margin-top:56px;display:grid;justify-items:center}
+  .cargo{background:var(--paper);border:2px solid var(--ink);border-radius:4px;padding:18px 20px;text-align:left}
+  .cargo h3{font-size:24px;margin-bottom:6px}
+  .cargo p{margin:0;font-size:16px;color:var(--muted)}
+  .cargo .quando{display:block;margin-top:12px;font-size:14px;font-weight:600;color:var(--ink)}
+  .diretor{max-width:380px;border-width:3px;box-shadow:8px 8px 0 var(--ink)}
+  .tronco{width:3px;height:40px;background:var(--ink)}
+  .deptos{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:100%;padding-top:40px}
+  .deptos::before{content:"";position:absolute;top:0;left:12.5%;right:12.5%;height:3px;background:var(--ink)}
+  .deptos .cargo{position:relative}
+  .deptos .cargo::before{content:"";position:absolute;top:-42px;left:50%;width:3px;height:40px;background:var(--ink)}
+  .deptos .ativo{background:var(--ink);color:#fff}
+  .deptos .ativo p,.deptos .ativo .quando{color:#D8E0EE}
+  .estagiario{margin-top:40px;max-width:520px;border-style:dashed;text-align:center}
+  .estagiario-liga{width:3px;height:40px;margin-top:0;background:repeating-linear-gradient(var(--ink) 0 6px,transparent 6px 11px)}
+
+  /* redes */
+  .redes{background:var(--ink-deep);color:#fff;padding:104px 0}
+  .redes .lede{color:#C3CDE0}
+  .lista-redes{margin:48px 0 0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.2)}
+  .lista-redes a{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.2);text-decoration:none}
+  .lista-redes .rede{font-family:var(--display);font-size:38px;font-weight:700;line-height:1}
+  .lista-redes .oque{color:#C3CDE0}
+  .lista-redes .handle{font-weight:600;color:var(--sun)}
+  .lista-redes a:hover .rede{color:var(--sun)}
+  .lista-redes a:hover .handle{text-decoration:underline;text-underline-offset:5px}
+
+  /* rodapé */
+  footer{background:var(--ink);color:#C3CDE0;padding:56px 0 40px;font-size:16px}
+  footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:start}
+  footer svg{width:56px;height:74px}
+  footer p{margin:0 0 10px;max-width:60ch}
+  footer strong{color:#fff}
+  footer a{color:var(--sun)}
+  footer small{display:block;margin-top:18px;font-size:14px}
+
+  /* telas menores */
+  @media (max-width:960px){
+    .hero .wrap{grid-template-columns:1fr;gap:48px}
+    .deptos{grid-template-columns:repeat(2,1fr)}
+    .deptos::before{display:none}
+    .deptos .cargo::before{display:none}
+    .lista-redes a{grid-template-columns:1fr;gap:6px}
+    footer .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:17px}
+    .top nav{display:none}
+    .hero{padding:40px 0 72px}
+    .constantes dl{grid-template-columns:1fr;gap:14px}
+    .constantes dl>div{border-left:0;padding:0}
+    .linha{grid-template-columns:1fr;gap:8px}
+    .situacao{justify-self:start}
+    .deptos{grid-template-columns:1fr}
+    .carimbo{bottom:84px;right:14px;font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="coruja" viewBox="290 200 444 580">
+    <path fill="#fff" d="M372 318 L362 212 L452 282 Z"/>
+    <path fill="#fff" d="M652 318 L662 212 L572 282 Z"/>
+    <ellipse fill="#fff" cx="512" cy="560" rx="178" ry="190"/>
+    <ellipse fill="#fff" cx="512" cy="392" rx="172" ry="150"/>
+    <g fill="none" stroke="#14213D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+      <path d="M470 560 l14 14 l14 -14"/><path d="M526 560 l14 14 l14 -14"/>
+      <path d="M442 600 l14 14 l14 -14"/><path d="M498 600 l14 14 l14 -14"/><path d="M554 600 l14 14 l14 -14"/>
+    </g>
+    <circle fill="#14213D" cx="440" cy="392" r="54"/><circle fill="#14213D" cx="584" cy="392" r="54"/>
+    <circle fill="#fff" cx="458" cy="398" r="18"/><circle fill="#fff" cx="566" cy="398" r="18"/>
+    <circle cx="440" cy="392" r="66" fill="none" stroke="#F5B700" stroke-width="15"/>
+    <circle cx="584" cy="392" r="66" fill="none" stroke="#F5B700" stroke-width="15"/>
+    <path d="M502 384 Q512 372 522 384" fill="none" stroke="#F5B700" stroke-width="13" stroke-linecap="round"/>
+    <path fill="#F5B700" d="M493 452 L531 452 L512 494 Z"/>
+    <g transform="rotate(-4 512 680)">
+      <path fill="#F5B700" d="M300 690 L512 646 L726 704 L716 744 L512 690 L310 732 Z" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/>
+      <g stroke="#14213D" stroke-width="5" stroke-linecap="round">
+        <line x1="336" y1="684" x2="340" y2="702"/><line x1="370" y1="677" x2="372" y2="689"/><line x1="404" y1="670" x2="408" y2="688"/>
+        <line x1="438" y1="663" x2="440" y2="675"/><line x1="472" y1="656" x2="476" y2="674"/><line x1="552" y1="657" x2="548" y2="675"/>
+        <line x1="586" y1="666" x2="584" y2="678"/><line x1="620" y1="675" x2="616" y2="693"/><line x1="654" y1="684" x2="652" y2="696"/>
+        <line x1="688" y1="693" x2="684" y2="711"/>
+      </g>
+    </g>
+    <ellipse fill="#fff" cx="372" cy="690" rx="46" ry="34" stroke="#14213D" stroke-width="7"/>
+    <ellipse fill="#fff" cx="652" cy="690" rx="46" ry="34" stroke="#14213D" stroke-width="7"/>
+    <ellipse fill="#F5B700" cx="466" cy="752" rx="30" ry="14"/><ellipse fill="#F5B700" cx="558" cy="752" rx="30" ry="14"/>
+  </symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="IBRAPI, página inicial">
+      <svg aria-hidden="true"><use href="#coruja"/></svg>
+      <b>IBRAPI</b>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#pauta">Pesquisas</a>
+      <a href="#organograma">Departamentos</a>
+      <a href="#redes">Onde votar</a>
+    </nav>
+  </div>
+</div>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-texto">
+        <h1>Ciência que ninguém pediu.</h1>
+        <p>O Instituto Brasileiro de Pesquisas Inúteis responde, com rigor absoluto, as perguntas que ninguém fez. Os dados vêm de você.</p>
+        <div class="actions">
+          <a class="btn btn-sun" href="#redes">Seguir o Instituto</a>
+          <a class="btn btn-line" href="#pauta">Ver as pesquisas</a>
+        </div>
+      </div>
+
+      <div class="ficha" aria-live="polite">
+        <header><span>Formulário de coleta nº 0006</span><span>Pesquisa em andamento</span></header>
+        <form id="coleta">
+          <fieldset>
+            <legend>Quanto tempo dura o “já já”?</legend>
+            <p class="instr">Marque uma opção. Respostas sinceras são recomendadas, mas não verificadas.</p>
+            <label class="opcao"><input type="radio" name="jaja" value="5 minutos"> 5 minutos</label>
+            <label class="opcao"><input type="radio" name="jaja" value="30 minutos"> 30 minutos</label>
+            <label class="opcao"><input type="radio" name="jaja" value="2 horas"> 2 horas</label>
+            <label class="opcao"><input type="radio" name="jaja" value="amanhã"> Amanhã</label>
+            <label class="opcao"><input type="radio" name="jaja" value="nunca"> Nunca</label>
+          </fieldset>
+          <button class="btn enviar" type="submit" disabled>Registrar meu voto</button>
+        </form>
+        <div class="resultado" id="resultado" hidden>
+          <h3>Voto protocolado.</h3>
+          <p class="protocolo">Protocolo nº <span id="protocolo">00000</span></p>
+          <p>Você respondeu <strong id="escolha"></strong>. O IBRAPI agradece sua contribuição para a ciência inútil.</p>
+          <p>Este voto vale em caráter extraoficial. Para entrar no relatório oficial, vote nos comentários do vídeo da pesquisa em qualquer uma das nossas redes.</p>
+          <p><a class="btn btn-sun" href="#redes">Votar oficialmente</a></p>
+          <button class="voltar" type="button" id="voltar">Mudar meu voto</button>
+          <div class="carimbo" id="carimbo" aria-hidden="true">PROTOCOLADO</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="constantes" aria-label="Metodologia oficial">
+    <div class="wrap">
+      <dl>
+        <div><dt>Margem de erro</dt><dd>± tanto faz</dd></div>
+        <div><dt>Fonte</dt><dd>confia</dd></div>
+        <div><dt>Amostra</dt><dd>você e seus parentes</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pauta" id="pauta">
+    <div class="wrap">
+      <h2>Pauta oficial de pesquisas</h2>
+      <p class="lede">Cada pergunta vira um vídeo de convocação e, depois da votação, um relatório com o resultado. Aqui está o que o Instituto vai investigar primeiro.</p>
+
+      <div class="registro">
+        <article class="linha">
+          <span class="num">Nº 0001</span>
+          <div><h3>Quando começa o Natal no Brasil?</h3><p>Panetone em setembro, pisca-pisca do vizinho ou só no dia 24. A data oficial será homologada.</p></div>
+          <span class="situacao aberta">Coleta em dezembro</span>
+        </article>
+        <article class="linha">
+          <span class="num">Nº 0002</span>
+          <div><h3>A pergunta mais temida do almoço de família</h3><p>“E as namoradinhas?” e “Quando vai casar?” disputam o primeiro lugar.</p></div>
+          <span class="situacao aberta">Coleta em dezembro</span>
+        </article>
+        <article class="linha">
+          <span class="num">Nº 0003</span>
+          <div><h3>Qual promessa de Ano Novo dura menos?</h3><p>Medimos a expectativa de vida da academia, da dieta e do “agora eu economizo”.</p></div>
+          <span class="situacao">Coleta em dezembro</span>
+        </article>
+        <article class="linha">
+          <span class="num">Nº 0006</span>
+          <div><h3>Quanto tempo dura o “já já”?</h3><p>Uma das maiores perguntas da física brasileira, com resultado separado por estado.</p></div>
+          <span class="situacao">Coleta em janeiro</span>
+        </article>
+        <article class="linha">
+          <span class="num">Nº 0007</span>
+          <div><h3>O que tem dentro do pote de sorvete?</h3><p>Feijão, linha de costura ou documentos. Spoiler: quase nunca é sorvete.</p></div>
+          <span class="situacao">Coleta em janeiro</span>
+        </article>
+        <article class="linha">
+          <span class="num">Nº 0010</span>
+          <div><h3>Biscoito ou bolacha: o estudo definitivo</h3><p>O Instituto vai encerrar o debate. Ninguém vai aceitar, mas vai estar encerrado.</p></div>
+          <span class="situacao">Coleta em janeiro</span>
+        </article>
+      </div>
+      <p class="nota">Tem uma pergunta inútil que precisa de resposta? Mande nos comentários de qualquer vídeo. As melhores entram na pauta.</p>
+    </div>
+  </section>
+
+  <section class="org" id="organograma">
+    <div class="wrap">
+      <h2>Organograma oficial</h2>
+      <p class="lede">O IBRAPI é dividido em departamentos. Cada um cuida de um tipo de investigação, e todos respondem à mesma diretoria.</p>
+
+      <div class="arvore">
+        <div class="cargo diretor">
+          <h3>Dr. Clodoaldo Pereira</h3>
+          <p>Diretor-Presidente. Comenta os resultados mais polêmicos e assina tudo sem ler.</p>
+        </div>
+        <div class="tronco" aria-hidden="true"></div>
+        <div class="deptos">
+          <div class="cargo ativo">
+            <h3>Departamento de Pesquisas</h3>
+            <p>Enquetes absurdas com votos reais e relatórios em tom de telejornal.</p>
+            <span class="quando">Em funcionamento</span>
+          </div>
+          <div class="cargo">
+            <h3>Departamento Jurídico</h3>
+            <p>O Tribunal das Pequenas Causas Domésticas julga brigas de casal, irmãos e colegas de casa.</p>
+            <span class="quando">Abre em janeiro</span>
+          </div>
+          <div class="cargo">
+            <h3>Departamento de Dramaturgia</h3>
+            <p>A Novela do Grupo transforma o caos do grupo da família em capítulo de novela.</p>
+            <span class="quando">Em breve</span>
+          </div>
+          <div class="cargo">
+            <h3>Departamento de Esportes</h3>
+            <p>O Narra Aí narra seus momentos comuns como se fossem a final da Copa.</p>
+            <span class="quando">Em breve</span>
+          </div>
+        </div>
+        <div class="estagiario-liga" aria-hidden="true"></div>
+        <div class="cargo estagiario" style="margin-top:0">
+          <h3>Júnior, o Estagiário</h3>
+          <p>Responsável oficial por todos os erros do Instituto. Publica as erratas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="redes" id="redes">
+    <div class="wrap">
+      <h2>Onde votar</h2>
+      <p class="lede">Os relatórios oficiais usam os votos deixados nos comentários e nas enquetes. Escolha sua rede e participe da ciência.</p>
+      <ul class="lista-redes">
+        <li><a href="https://www.tiktok.com/@ibrapi.oficial" target="_blank" rel="noopener">
+          <span class="rede">TikTok</span><span class="oque">Convocações e relatórios em vídeo curto</span><span class="handle">@ibrapi.oficial</span></a></li>
+        <li><a href="https://www.instagram.com/ibrapi.oficial/" target="_blank" rel="noopener">
+          <span class="rede">Instagram</span><span class="oque">Enquetes diárias nos stories e Reels</span><span class="handle">@ibrapi.oficial</span></a></li>
+        <li><a href="https://www.youtube.com/@ibrapi.oficial" target="_blank" rel="noopener">
+          <span class="rede">YouTube</span><span class="oque">Shorts e o arquivo completo de relatórios</span><span class="handle">@ibrapi.oficial</span></a></li>
+        <li><a href="https://www.facebook.com/ibrapi.oficial/" target="_blank" rel="noopener">
+          <span class="rede">Facebook</span><span class="oque">Comunicados oficiais e Reels</span><span class="handle">IBRAPI</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg aria-hidden="true"><use href="#coruja"/></svg>
+    <div>
+      <p><strong>IBRAPI – Instituto Brasileiro de Pesquisas Inúteis</strong> é um instituto fictício de humor, sem ligação com nenhum órgão público ou instituto de pesquisa real.</p>
+      <p>Os resultados divulgados vêm de votos reais dos seguidores e não têm nenhum valor científico.</p>
+      <p>Quer patrocinar uma pesquisa? Escreva para <a href="mailto:ibrapi.oficial@gmail.com">ibrapi.oficial@gmail.com</a>.</p>
+      <small>© 2026 IBRAPI. Margem de erro: ± tanto faz.</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var form = document.getElementById('coleta');
+    var btn = form.querySelector('.enviar');
+    var res = document.getElementById('resultado');
+    var carimbo = document.getElementById('carimbo');
+    form.addEventListener('change', function(){ btn.disabled = !form.querySelector('input:checked'); });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var marcado = form.querySelector('input:checked');
+      if(!marcado) return;
+      document.getElementById('escolha').textContent = marcado.parentNode.textContent.trim().toLowerCase();
+      document.getElementById('protocolo').textContent = String(Math.floor(10000 + Math.random()*89999));
+      form.hidden = true;
+      res.hidden = false;
+      carimbo.classList.remove('bate'); void carimbo.offsetWidth; carimbo.classList.add('bate');
+      res.querySelector('h3').setAttribute('tabindex','-1'); res.querySelector('h3').focus();
+    });
+    document.getElementById('voltar').addEventListener('click', function(){
+      res.hidden = true; form.hidden = false; form.querySelector('input:checked').focus();
+    });
+  })();
+</script>
+</body>
+</html>
